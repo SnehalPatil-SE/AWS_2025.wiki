@@ -74,3 +74,6 @@ Application (ALB) | Smart Host | Web apps, routing by URL/host | High | Medium
 Network (NLB) | Fast Gatekeeper | Ultra-fast, low-latency traffic | Low | High
 Gateway (GWLB) | Security Officer | Traffic inspection & firewalls | Medium | Medium
 Classic (CLB) | Old-School Host | Legacy apps (not for new systems) | Low | Medium
+
+
+<img width="502" height="753" alt="image" src="https://github.com/user-attachments/assets/98a39f8f-02ea-430c-aeaa-8e61ae654571" />
