@@ -148,3 +148,5 @@ SOA | Company departments | Enterprise systems
 Layered | Layered cake | Business logic apps
 Client-Server | Restaurant | Web & mobile apps
 Peer-to-Peer (P2P) | Potluck party | File sharing, decentralized
+
+<img width="502" height="753" alt="image" src="https://github.com/user-attachments/assets/e85429bb-f8b6-4da1-8d16-f116fec8b746" />
